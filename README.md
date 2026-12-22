@@ -7,13 +7,13 @@ This template provides a minimal setup to get React working in Vite with HMR and
 
 ## To run this application excute below commands:
 
-    	npm install
-    	npm run dev
+    npm install
+    npm run dev
 
 ## To run lint 
 
-        npm run lint
+    npm run lint
 
-## It will be open into http://localhost:5173
+### Contact managamnet application with AI chatbot will be running on http://localhost:5173
 
 
