@@ -1,0 +1,133 @@
+{
+    "contact_app_title": "Contact App",
+    "nav_links": {
+        "contacts_link": "Contacts",
+        "about_link": "About",
+        "logout_link": "Log out",
+        "microsoft_teams_link": "Microsoft Teams"
+    },
+    "add_contact": "Add Contact",
+    "edit_contact": "Edit Contact",
+    "delete_contact": "Delete Contact",
+    "update_contact_btn": "Update Contact",
+    "save_contact_btn": "Save Contact",
+    "cancel_btn": "Cancel",
+    "view_btn": "View",
+    "edit_btn": "Edit",
+    "delete_btn": "Delete",
+    "contact_list": "Contact List",
+    "contacts": "Contacts",
+    "delete_confirmation_msg": "Are you sure you want to delete : {{name}}? This action cannot be undone.",
+    "get_all_contacts": "Contact fetched successfully.",
+    "alert_meassages": {
+        "get_all_contacts": "Contact fetched successfully.",
+        "error_contact": "Failed to fetch contacts.",
+        "save_contact": "Contact added successfully.",
+        "update_contact": "Contact updated successfully.",
+        "delete_contact": "Contact deleted successfully."
+    },
+    "data-grid-header": {
+        "name": "Name",
+        "mobileNo": "Mobile No",
+        "country": "Country",
+        "actions": "Actions",
+        "email": "Email"
+    },
+    "serach_placeholder": "Search by name, email, phone, or country...",
+    "datagrid": {
+        "rowsPerPage": "Row per Page",
+        "of": "of",
+        "moreThan": "more than"
+    },
+    "form_label": {
+        "name": "Name",
+        "mobileNo": "Mobile No",
+        "email": "Email",
+        "country": "Country"
+    },
+    "form_helperText": {
+        "name": "This contact name is required.",
+        "mobileNo": "This mobile number is required.",
+        "email_required": "This email is required.",
+        "email_format": "Please enter valid email.",
+        "country": "This country is required."
+    },
+    "about": {
+        "contct_app_title": "Contact Application & AI Chatbot",
+        "contact_app_description": "Organize your contacts with simplicity and efficiency with AI chatbot or assistent.",
+        "app_title": "About the Application",
+        "app_description": "Contact Manager is a modern web application that helps you store, organize, and manage your contacts effortlessly. Whether it's personal or professional contacts, everything is available in one secure and easy-to-use place with AI chatbot.AI Chatbot is intelligent virtual assistant that uses artificial intelligence to understand user queries, provide instant responses, and assist with tasks through natural conversations via chat or voice(speech).",
+        "features": "Features",
+        "add_contact_title": "Add Contacts",
+        "add_contact_desc": "Create new contacts with essential details.",
+        "edit_contact_title": "Update Contacts",
+        "edit_contact_desc": "Update contact information anytime.",
+        "search_contact_title": "Search",
+        "search_contact_desc": "Find contacts instantly using search.",
+        "delete_contact_title": "Delete",
+        "delete_contact_desc": "Remove unwanted contacts easily.",
+        "technologies_used": "Technologies Used",
+        "our_mission_title": "Our Mission",
+        "our_mission_desc": "Our mission is to provide a simple, fast, and reliable contact management experience while demonstrating modern React development practices.",
+        "view_profile_title": "View Profile",
+        "view_profile_description": "View profile photo,username,email and role for current user loggedin.",
+        "ai_chatbot_title": "AI Chatbot",
+        "ai_chatbot_description": "AI Chatbot helps users by answering queries, sharing information, and automating tasks anytime via user's text or voice"
+    },
+    "login": {
+        "footerText": "Don't have an account?",
+        "footerLinkto": "/signup",
+        "footerLinkText": "Create Account",
+        "submitLabel": "Login",
+        "signin_label": "Sign In",
+        "create_account_label": "Create Account",
+        "login_desc": "Welcome back! Please login to continue.",
+        "create_account_desc": "Create an account to manage your contacts with ease.",
+        "username_label": "Username",
+        "fullName_label": "Full Name",
+        "email_label": "Email Address",
+        "password_label": "Password",
+        "confirm_password_label": "Confirm Password",
+        "remember_me_label": "Remember me",
+        "role_label": "Role",
+        "signup_footerText": "Already have an account?"
+    },
+    "sign_up_role": {
+        "admin": "Admin",
+        "user": "User",
+        "super_admin": "Super Admin"
+    },
+    "profile": {
+        "back_button": "Back",
+        "unknown_user": "Unknown User",
+        "username_label": "Username",
+        "email_label": "Email Address",
+        "role_label": "Role",
+        "view_profile": "View Profile",
+        "upload_photo": "Upload Photo",
+        "upload_profile_photo": "Upload Profile Photo",
+        "supported_formats": "Supported formats: JPG, PNG. Maximum size: 5 MB.",
+        "uploading": "Uploading...",
+        "valid_image_formats": "Please upload a valid image.",
+        "max_image_size": "Image size should not exceed 5 MB.",
+        "upload_success": "Profile photo uploaded successfully.",
+        "upload_error": "Failed to upload profile photo. Please try again."
+    },
+    "not_found": {
+        "code": "404",
+        "title": "Page Not Found",
+        "description": "Sorry, the page you are looking for does not exist."
+    },
+    "chatbot": {
+        "connectionError": "Sorry, I encountered an issue connecting to my server. Please try again.",
+        "welcomeMessage": "Hello! I'm AI chatbot, your virtual assistant. How can I assist you today?",
+        "helpMessage": "How can I help you?",
+        "goodbyeMessage": "Thank you for chatting with me! Have a great day!",
+        "chatAssistant": "Chat AI Assistant",
+        "AITyping": "AI Typing...",
+        "AskAI": "Ask AI something...",
+        "close": "Close",
+        "send": "Send message",
+        "askAnything": "Ask Anything"
+    }
+}

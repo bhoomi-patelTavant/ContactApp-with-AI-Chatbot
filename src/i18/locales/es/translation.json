@@ -1,0 +1,133 @@
+{
+    "contact_app_title": "aplicación de contacto",
+    "nav_links": {
+        "contacts_link": "Contactos",
+        "about_link": "Acerca de",
+        "logout_link": "Finalizar la sesión",
+        "microsoft_teams_link": "Microsoft Teams"
+    },
+    "add_contact": "Agregar contacto",
+    "edit_contact": "Editar contacto",
+    "delete_contact": "Eliminar contacto",
+    "update_contact_btn": "Actualizar contacto",
+    "save_contact_btn": "Guardar contacto",
+    "cancel_btn": "Cancelar",
+    "view_btn": "Vista",
+    "edit_btn": "Editar",
+    "delete_btn": "Borrar",
+    "contact_list": "Lista de contactos",
+    "contacts": "Contactos",
+    "delete_confirmation_msg": "¿Estás segura de que quieres eliminar: {{name}}? Esta acción no se puede deshacer.",
+    "get_all_contacts": "Contacto recuperado con éxito.",
+    "alert_meassages": {
+        "get_all_contacts": "Contacto recuperado con éxito.",
+        "error_contact": "No se pudieron obtener los contactos.",
+        "save_contact": "Contacto añadido correctamente.",
+        "update_contact": "Contacto actualizado correctamente.",
+        "delete_contact": "Contacto eliminado correctamente."
+    },
+    "data-grid-header": {
+        "name": "Nombre",
+        "mobileNo": "Número de móvil",
+        "country": "País",
+        "actions": "Comportamiento",
+        "email": "Correo electrónico"
+    },
+    "serach_placeholder": "Buscar por nombre, correo electrónico, teléfono o país...",
+    "datagrid": {
+        "rowsPerPage": "Fila por página",
+        "of": "de",
+        "moreThan": "más que"
+    },
+    "form_label": {
+        "name": "nombre",
+        "mobileNo": "Número de móvil",
+        "email": "Correo electrónico",
+        "country": "País"
+    },
+    "form_helperText": {
+        "name": "Este nombre de contacto es obligatorio.",
+        "mobileNo": "Este número de teléfono móvil es obligatorio.",
+        "email_required": "Este correo electrónico es obligatorio.",
+        "email_format": "Por favor ingrese un correo electrónico válido.",
+        "country": "Este país es necesario."
+    },
+    "about": {
+        "contct_app_title": "Aplicación de contactos y chatbot de IA",
+        "contact_app_description": "Organiza tus contactos de forma sencilla y eficiente con la ayuda de un chatbot de IA.",
+        "app_title": "Acerca de la aplicación",
+        "app_description": "Contact Manager es una moderna aplicación web que te ayuda a almacenar, organizar y gestionar tus contactos sin esfuerzo. Tanto si son contactos personales como profesionales, todo está disponible en un único lugar seguro y fácil de usar. Además, cuenta con un chatbot de IA, un asistente virtual inteligente que entiende tus consultas, ofrece respuestas al instante y te ayuda con tareas mediante conversaciones naturales por texto o voz.",
+        "features": "Características",
+        "add_contact_title": "Agregar contactos",
+        "add_contact_desc": "Crea nuevos contactos con información esencial.",
+        "edit_contact_title": "Actualizar contactos",
+        "edit_contact_desc": "Actualiza tu información de contacto cuando quieras.",
+        "search_contact_title": "Buscar",
+        "search_contact_desc": "Encuentra contactos al instante mediante la búsqueda.",
+        "delete_contact_title": "Borrar",
+        "delete_contact_desc": "Elimina fácilmente los contactos no deseados.",
+        "technologies_used": "Tecnologías utilizadas",
+        "our_mission_title": "Nuestra Misión",
+        "our_mission_desc": "Nuestra misión es proporcionar una experiencia de gestión de contactos sencilla, rápida y fiable, al tiempo que demostramos las prácticas modernas de desarrollo con React.",
+        "view_profile_title": "Ver perfil",
+        "view_profile_description": "Consulta la foto de perfil, el nombre de usuario, el correo electrónico y el rol del usuario que ha iniciado sesión.",
+        "ai_chatbot_title": "Chatbot de IA",
+        "ai_chatbot_description": "El chatbot de IA ayuda a los usuarios respondiendo preguntas, compartiendo información y automatizando tareas en cualquier momento mediante texto o voz."
+    },
+    "login": {
+        "footerText": "¿No tienes una cuenta?",
+        "footerLinkto": "/signup",
+        "footerLinkText": "Crear una cuenta",
+        "submitLabel": "Acceso",
+        "signin_label": "Iniciar sesión",
+        "create_account_label": "Crear una cuenta",
+        "login_desc": "¡Bienvenido de nuevo! Inicia sesión para continuar.",
+        "create_account_desc": "Crea una cuenta para gestionar tus contactos fácilmente.",
+        "username_label": "Nombre de usuario",
+        "fullName_label": "Nombre completo",
+        "email_label": "Dirección de correo electrónico",
+        "password_label": "Contraseña",
+        "confirm_password_label": "confirmar Contraseña",
+        "remember_me_label": "Acuérdate de mí",
+        "role_label": "Role",
+        "signup_footerText": "¿Ya tienes una cuenta?"
+    },
+    "sign_up_role": {
+        "admin": "Administradora",
+        "user": "Usuario",
+        "super_admin": "Súper administrador"
+    },
+    "profile": {
+        "back_button": "Volver",
+        "unknown_user": "Usuario desconocido",
+        "username_label": "Nombre de usuario",
+        "email_label": "Dirección de correo electrónico",
+        "role_label": "Rol",
+        "view_profile": "Ver perfil",
+        "upload_photo": "Subir foto",
+        "upload_profile_photo": "Subir foto de perfil",
+        "supported_formats": "Formatos compatibles: JPG, PNG. Tamaño máximo: 5 MB.",
+        "uploading": "Subiendo...",
+        "valid_image_formats": "Por favor sube una imagen válida.",
+        "max_image_size": "El tamaño de la imagen no debe exceder los 5 MB.",
+        "upload_success": "Foto de perfil subida con éxito.",
+        "upload_error": "Error al subir la foto de perfil. Por favor, inténtalo de nuevo."
+    },
+    "not_found": {
+        "code": "404",
+        "title": "Página no encontrada",
+        "description": "Lo sentimos, la página que buscas no existe."
+    },
+    "chatbot": {
+        "connectionError": "Lo siento, encontré un problema al conectarme a mi servidor. Por favor, inténtalo de nuevo.",
+        "welcomeMessage": "¡Hola! Soy AI chatbot, tu asistente virtual. ¿Cómo puedo ayudarte hoy?",
+        "helpMessage": "¿Cómo puedo ayudarte?",
+        "goodbyeMessage": "¡Gracias por chatear conmigo! ¡Que tengas un gran día!",
+        "chatAssistant": "Asistente de chat AI",
+        "AITyping": "AI escribiendo...",
+        "AskAI": "Pregúntale algo a AI...",
+        "close": "Cerrar",
+        "send": "Enviar mensaje",
+        "askAnything": "Preguntar cualquier cosa"
+    }
+}
